@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Aya 🌹</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#E8DFF5;--ink:#2B1A3D;--soft:#5A4870;--acc:#6B4A8C;--box:#B8C9E8;--lid:#FFF1DC;--rib:#F6C9D4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1D1229;--ink:#F3EAF8;--soft:#C9B8DC;--acc:#F6C9D4;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1D1229;--ink:#F3EAF8;--soft:#C9B8DC;--acc:#F6C9D4;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Dancing Script","Segoe Script","Brush Script MT",cursive;font-weight:600;font-size:22px;line-height:1.5;text-align:center}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px 16px}
+.hint{color:var(--soft);margin:0}
+.sm{font-weight:700;font-size:clamp(30px,7vw,40px);margin:0}
+.deco{font-size:28px;letter-spacing:.35em;margin:0;display:none}
+.deco.show{display:block}
+/* gift */
+.gift{all:unset;cursor:pointer;position:relative;width:170px;height:170px;display:block;animation:wob 2.4s ease-in-out infinite;filter:drop-shadow(0 8px 10px rgba(43,26,61,.2))}
+.gift:focus-visible{outline:3px solid var(--acc);outline-offset:8px;border-radius:12px}
+.gift .body{position:absolute;left:12px;right:12px;bottom:0;height:108px;background:var(--box);border-radius:6px}
+.gift .body:after,.gift .lid:after{content:"";position:absolute;left:50%;width:26px;margin-left:-13px;top:0;bottom:0;background:var(--rib)}
+.gift .lid{position:absolute;left:0;right:0;top:26px;height:40px;background:var(--lid);border-radius:6px;transition:transform .6s cubic-bezier(.3,1.4,.5,1);transform-origin:left bottom}
+.gift .bow{position:absolute;left:50%;top:-4px;margin-left:-22px;font-size:44px;line-height:1;transition:transform .6s,opacity .6s}
+.gift.open{animation:none}
+.gift.open .lid{transform:translate(-26px,-56px) rotate(-22deg)}
+.gift.open .bow{transform:translate(30px,-54px) rotate(18deg);opacity:0}
+@keyframes wob{0%,100%{transform:rotate(0)}8%{transform:rotate(-4deg)}16%{transform:rotate(4deg)}24%{transform:rotate(0)}}
+.pop{position:fixed;font-size:26px;pointer-events:none;animation:up 1.6s ease-out forwards;z-index:9}
+@keyframes up{to{transform:translateY(-240px) rotate(20deg);opacity:0}}
+/* title */
+.love{display:none;margin:0;font-weight:700}
+.love.show{display:block;animation:in .8s ease-out}
+@keyframes in{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+.love small{display:block;font-size:clamp(40px,12vw,68px);color:var(--soft);line-height:1.1}
+.love b{display:block;font-weight:700;font-size:clamp(66px,22vw,150px);line-height:.95}
+.down{display:none;color:var(--acc);text-decoration:none;font-size:26px}
+.down.show{display:inline}
+/* cards */
+#st{display:none;max-width:780px;margin:0 auto;padding:40px 18px 80px}
+#st.show{display:block}
+#st h2{font-size:clamp(36px,8vw,52px);margin:0}
+.tip{color:var(--soft);margin:2px 0 30px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px 20px}
+.s{all:unset;cursor:pointer;position:relative;display:flex;align-items:center;justify-content:center;min-height:170px;padding:22px 20px;background:var(--c);color:#2B1A3D;border:7px solid #fff;border-radius:22px;font-weight:700;font-size:25px;line-height:1.35;box-shadow:0 6px 0 rgba(43,26,61,.14),0 12px 22px rgba(43,26,61,.16);transform:rotate(var(--r));transition:transform .25s;overflow:hidden}
+.s:hover{transform:rotate(0) scale(1.03)}
+.s:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
+.s .txt{opacity:0;transition:opacity .5s .2s}
+.s .txt:after{content:" 🌹";font-size:.8em}
+.s .cover{position:absolute;inset:0;background:var(--c);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;transition:transform .55s ease,opacity .45s ease;font-size:22px}
+.s .cover:before{content:"";position:absolute;inset:8px;border:2px dashed rgba(43,26,61,.35);border-radius:14px}
+.s .cover i{font-style:normal;font-size:46px;line-height:1}
+.s .cover em{font-style:normal;font-size:20px;opacity:.8}
+.s.on .cover{opacity:0;transform:scale(.7) rotate(-10deg);pointer-events:none}
+.s.on .txt{opacity:1}
+.s:nth-child(3n+1){--c:#F6C9D4;--r:-2.5deg}.s:nth-child(3n+2){--c:#FFF1DC;--r:2deg}.s:nth-child(3n){--c:#B8C9E8;--r:-1.5deg}
+.s.last{grid-column:1/-1;font-size:30px;--c:#F6C9D4;--r:-1deg}
+.end{margin:46px 0 0;font-size:30px}
+.mus{all:unset;cursor:pointer;position:fixed;top:calc(env(safe-area-inset-top,0px) + 12px);right:12px;width:46px;height:46px;border-radius:50%;background:#fff;color:#2B1A3D;display:none;align-items:center;justify-content:center;font-size:22px;box-shadow:0 4px 12px rgba(43,26,61,.25);z-index:10}
+.mus.show{display:flex}
+.mus:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.songbox{margin:46px 0 0}
+.songbox .tip{margin:0 0 14px}
+.song{display:inline-block;background:#fff;color:#2B1A3D;text-decoration:none;font-weight:700;font-size:28px;padding:12px 28px;border-radius:999px;box-shadow:0 6px 0 rgba(43,26,61,.14),0 12px 22px rgba(43,26,61,.16)}
+.song:focus-visible,.alt a:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
+.alt{margin:16px 0 0;font-size:22px}
+.alt a{color:var(--acc)}
+@media (max-width:520px){.grid{grid-template-columns:1fr}.s{font-size:24px}.s.last{font-size:27px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <p class="hint" id="hint">I made something small for you</p>
+  <button class="gift" id="gift" aria-label="Open the gift" aria-expanded="false">
+    <span class="body"></span><span class="lid"></span><span class="bow">🎀</span>
+  </button>
+  <p class="sm" id="cta">Tap to open the gift</p>
+  <p class="deco" id="d1" aria-hidden="true">🌹 💗 🌹</p>
+  <h1 class="love" id="love"><small>I LOVE</small><b>AYA<br>JAMOULI</b></h1>
+  <p class="deco" id="d2" aria-hidden="true">💗 🌹 💗 🌹 💗</p>
+  <a class="down" id="down" href="#st">Keep scrolling ↓</a>
+</header>
+
+<section id="st">
+  <h2>A few words for you</h2>
+  <p class="tip">Tap each card to open it 🌹</p>
+  <div class="grid" id="grid"></div>
+  <p class="end" aria-hidden="true">🌹 💗 🌷 💗 🌹</p>
+</section>
+
+<script>
+var msgs=[
+ 'You are my support.',
+ 'You are the ray of hope that helps me when I feel sad.',
+ 'You made me love medicine even more.',
+ 'I see you as my older sister, or why not, my mother.',
+ 'I feel your tenderness in every class I attend.',
+ 'You are no longer just a teacher, you are a member of my family.',
+ 'You helped me hold on to my faith more.',
+ 'This is my third attempt with you in preparing for the medical exam, and I have never felt bored thanks to your wonderful explanation.',
+ 'Your family is lucky to have you.',
+ 'I ask God to protect you, your daughter and your husband.',
+ 'I love you so much, and I hope that one day I will meet you.'
+];
+var em=['💗','🌹','🌷','🤍','🎀','🌸'];
+function burst(x,y,n,rise){
+  for(var i=0;i<n;i++){var p=document.createElement('span');p.className='pop';p.textContent=em[i%em.length];
+    p.style.left=(x+(Math.random()*80-40))+'px';p.style.top=y+'px';p.style.animationDelay=(Math.random()*.3)+'s';
+    document.body.appendChild(p);setTimeout((function(p){return function(){p.remove()}})(p),2200);}
+}
+var grid=document.getElementById('grid');
+msgs.forEach(function(m,i){
+  var b=document.createElement('button');b.className='s'+(i===msgs.length-1?' last':'');b.setAttribute('aria-expanded','false');
+  b.innerHTML='<span class="cover"><i>🌹</i><em>tap to open</em></span><span class="txt"></span>';
+  b.querySelector('.txt').textContent=m;
+  b.addEventListener('click',function(e){
+    if(b.classList.contains('on'))return;
+    b.classList.add('on');b.setAttribute('aria-expanded','true');
+    var r=b.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,6);
+  });
+  grid.appendChild(b);
+});
+
+var g=document.getElementById('gift');
+g.addEventListener('click',function(){
+  if(g.classList.contains('open'))return;
+  g.classList.add('open');g.setAttribute('aria-expanded','true');
+  document.getElementById('hint').style.display='none';
+  document.getElementById('cta').style.display='none';
+  burst(window.innerWidth/2,window.innerHeight*.6,18);
+  setTimeout(function(){
+    ['love','down','st','d1','d2'].forEach(function(id){document.getElementById(id).classList.add('show')});
+  },650);
+});
+</script>
+</body>
+</html>
